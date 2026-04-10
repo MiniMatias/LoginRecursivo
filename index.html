@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AdminExpress – Sign In</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+  <div class="wrapper">
+
+   
+    <div class="panel panel--brand">
+      <div class="brand">
+        <h2 class="brand__name">AdminExpress</h2>
+      </div>
+      <div class="brand__circle brand__circle--top"></div>
+      <div class="brand__circle brand__circle--bottom"></div>
+    </div>
+
+   
+    <div class="panel panel--form">
+
+      <div class="form-header">
+        <h1 class="form-header__title">Let's <span class="form-header__highlight">Sign In</span> 👋</h1>
+        <p class="form-header__subtitle">Hey, enter your details to get sign in to your account.</p>
+      </div>
+
+      <form class="form" id="loginForm">
+
+   
+        <div class="field">
+          <label class="field__label" for="email">Email</label>
+          <div class="field__input-wrap">
+            <svg class="field__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            <input class="field__input" id="email" type="email" placeholder="Enter Email" autocomplete="email"/>
+          </div>
+        </div>
+
+
+        <div class="field">
+          <label class="field__label" for="password">Password</label>
+          <div class="field__input-wrap">
+            <svg class="field__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+            </svg>
+            <input class="field__input" id="password" type="password" placeholder="Enter Password" autocomplete="current-password"/>
+            <button type="button" class="field__eye-btn" id="eyeBtn" aria-label="Mostrar/ocultar contraseña">
+              <svg class="field__eye-icon" id="eyeIcon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="form__forgot">
+          <a class="form__forgot-link" href="#">Forgot password?</a>
+        </div>
+
+        <button class="btn btn--primary" type="submit">Sign In</button>
+
+        <p class="form__signup">
+          Don't have an account? <a class="form__signup-link" href="#">Sign Up</a>
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
